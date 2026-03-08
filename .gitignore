@@ -60,3 +60,6 @@ data/raw/metadata.csv
 *.ckpt
 *.nemo
 *.safetensors
+
+# Local backups
+.venv-backups/

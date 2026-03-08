@@ -28,6 +28,13 @@ Install dependencies:
 uv sync
 ```
 
+## Experiment Environment
+
+These experiments were run on:
+- CPU: AMD EPYC 7502 (32 cores / 64 threads)
+- GPU: NVIDIA GeForce RTX 3060 (12 GB VRAM, driver 570.133.20)
+- RAM: 125 GiB
+
 ## 2) Expected Data Layout
 
 Place your dataset like this:
