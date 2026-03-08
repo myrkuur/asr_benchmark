@@ -1,0 +1,62 @@
+# -----------------------------
+# Python / packaging
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -----------------------------
+# Tool caches
+# -----------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -----------------------------
+# OS / editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -----------------------------
+# Training / experiment artifacts
+# -----------------------------
+results/
+data/processed/
+data/augmented/
+
+# Keep raw dataset directory structure, but ignore audio binaries by default
+data/raw/records/
+data/raw/metadata.csv
+
+# Optional local HF cache if created in project
+.hf_home/
+
+# Logs and checkpoints
+*.log
+*.ckpt
+*.nemo
+*.safetensors
